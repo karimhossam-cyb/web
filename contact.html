@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Join Us - Karamantas Gym</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIDE MENU -->
+<div id="sideMenu">
+  <button id="menuCloseBtn" aria-label="Close menu">&times;</button>
+  <a href="index.html">🏠 Home</a>
+  <a href="programs.html">💪 Programs</a>
+  <a href="trainers.html">👤 Trainers</a>
+  <a href="pricing.html">💰 Pricing</a>
+  <a href="contact.html">📋 Join Us</a>
+</div>
+
+<header>
+  <h1>Join Our Gym</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="contact.html" class="active">Join Us</a>
+  </nav>
+  <div class="header-controls">
+    <button id="themeToggle">☀️ Light Mode</button>
+    <button id="menuOpenBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<section>
+  <div class="form-wrap">
+    <h2>Sign Up</h2>
+
+    <!-- Success Banner -->
+    <div id="successBanner"></div>
+
+    <form id="joinForm" novalidate>
+
+      <!-- Name -->
+      <div class="form-group">
+        <label for="fieldName">Full Name</label>
+        <input type="text" id="fieldName" placeholder="e.g. Ahmed Mohamed">
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="fieldEmail">Email Address</label>
+        <input type="email" id="fieldEmail" placeholder="you@example.com">
+      </div>
+
+      <!-- Phone -->
+      <div class="form-group">
+        <label for="fieldPhone">Phone Number <span style="color:var(--text-mute);font-size:0.8rem;">(optional)</span></label>
+        <input type="tel" id="fieldPhone" placeholder="+20 100 000 0000">
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label for="fieldPassword">Password</label>
+        <input type="password" id="fieldPassword" placeholder="Create a password">
+        <!-- Password Strength Indicator -->
+        <div class="strength-wrap">
+          <div class="strength-track"><div id="strengthBar"></div></div>
+          <span id="strengthLabel"></span>
+        </div>
+      </div>
+
+      <!-- Gender -->
+      <div class="form-group" id="genderGroup">
+        <label>Gender</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="male"> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+        </div>
+      </div>
+
+      <!-- Plan -->
+      <div class="form-group">
+        <label for="fieldPlan">Membership Plan</label>
+        <select id="fieldPlan">
+          <option value="basic">Basic — $20/month</option>
+          <option value="standard">Standard — $40/month</option>
+          <option value="premium">Premium — $60/month</option>
+        </select>
+      </div>
+
+      <!-- Message + Char Counter (Own Enhancement #6) -->
+      <div class="form-group">
+        <label for="fieldMessage">Message <span style="color:var(--text-mute);font-size:0.8rem;">(optional)</span></label>
+        <textarea id="fieldMessage" placeholder="Any questions or special requests?"></textarea>
+        <span id="charCount">0 / 500</span>
+      </div>
+
+      <button type="submit">Join Karamantas Gym</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© Karamantas Gym — All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

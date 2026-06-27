@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pricing - Karamantas Gym</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIDE MENU -->
+<div id="sideMenu">
+  <button id="menuCloseBtn" aria-label="Close menu">&times;</button>
+  <a href="index.html">🏠 Home</a>
+  <a href="programs.html">💪 Programs</a>
+  <a href="trainers.html">👤 Trainers</a>
+  <a href="pricing.html">💰 Pricing</a>
+  <a href="signup.php">📋 Sign Up</a>
+  <a href="login.php">🔑 Login</a>
+</div>
+
+<header>
+  <h1>Membership Plans</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="pricing.html" class="active">Pricing</a>
+    <a href="signup.php">Sign Up</a>
+    <a href="login.php">Login</a>
+  </nav>
+  <div class="header-controls">
+    <button id="themeToggle">☀️ Light Mode</button>
+    <button id="menuOpenBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<section>
+  <h2 style="font-family:'Oswald',sans-serif;font-size:2rem;color:var(--accent);text-transform:uppercase;letter-spacing:2px;margin-bottom:10px;">Choose Your Plan</h2>
+  <p style="color:var(--text-mute);margin-bottom:30px;">Click a plan to select it, then sign up below.</p>
+
+  <!-- Pricing Cards (Own Enhancement #5 — selectable with glow) -->
+  <div class="pricing-card">
+    <h3>Basic</h3>
+    <div class="price">$20<span style="font-size:1rem;color:var(--text-mute)">/mo</span></div>
+    <ul>
+      <li>Gym Access (6am–10pm)</li>
+      <li>Locker Room</li>
+      <li>1 Group Class / week</li>
+    </ul>
+    <button class="select-btn">Select Plan</button>
+  </div>
+
+  <div class="pricing-card">
+    <h3>Standard</h3>
+    <div class="price">$40<span style="font-size:1rem;color:var(--text-mute)">/mo</span></div>
+    <ul>
+      <li>24/7 Gym Access</li>
+      <li>Locker Room + Sauna</li>
+      <li>Unlimited Group Classes</li>
+      <li>1 PT Session / month</li>
+    </ul>
+    <button class="select-btn">Select Plan</button>
+  </div>
+
+  <div class="pricing-card">
+    <h3>Premium</h3>
+    <div class="price">$60<span style="font-size:1rem;color:var(--text-mute)">/mo</span></div>
+    <ul>
+      <li>24/7 Gym Access</li>
+      <li>All Amenities</li>
+      <li>Unlimited Group Classes</li>
+      <li>4 PT Sessions / month</li>
+      <li>Nutrition Consultation</li>
+    </ul>
+    <button class="select-btn">Select Plan</button>
+  </div>
+
+  <!-- CTA shown after selection -->
+  <div id="planCTA"></div>
+</section>
+
+<footer>
+  <p>© Karamantas Gym — All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

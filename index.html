@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Karamantas Gym - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIDE MENU -->
+<div id="sideMenu">
+  <button id="menuCloseBtn" aria-label="Close menu">&times;</button>
+  <a href="index.html">🏠 Home</a>
+  <a href="programs.html">💪 Programs</a>
+  <a href="trainers.html">👤 Trainers</a>
+  <a href="pricing.html">💰 Pricing</a>
+  <a href="signup.php">📋 Sign Up</a>
+  <a href="login.php">🔑 Login</a>
+</div>
+
+<header>
+  <h1>Karamantas Gym</h1>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="programs.html">Programs</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="signup.php">Sign Up</a>
+    <a href="login.php">Login</a>
+  </nav>
+  <div class="header-controls">
+    <button id="themeToggle">☀️ Light Mode</button>
+    <button id="menuOpenBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>Build Your <span>Dream Body</span></h2>
+  <p>Welcome to the best gym in town. Push your limits, break barriers, and start your fitness journey today.</p>
+  <a href="signup.php" class="hero-cta">Join Now</a>
+</section>
+
+<!-- SLIDESHOW -->
+<div style="max-width:1100px;margin:0 auto;padding:0 30px 40px;">
+  <div class="slideshow-container">
+    <button class="slide-arrow" id="slidePrev">&#8249;</button>
+
+    <div class="slide">
+      <span class="slide-badge">Welcome</span>
+      <h2>World-Class Equipment</h2>
+      <p>Train with the latest machines and free weights in a premium environment built for champions.</p>
+    </div>
+
+    <div class="slide">
+      <span class="slide-badge">Programs</span>
+      <h2>Expert-Led Programs</h2>
+      <p>From Weight Training to Yoga — every program is designed by certified professionals to get you real results.</p>
+    </div>
+
+    <div class="slide">
+      <span class="slide-badge">Community</span>
+      <h2>Join Our Community</h2>
+      <p>Thousands of members have transformed their lives here. Your journey starts with a single step.</p>
+    </div>
+
+    <div class="slide">
+      <span class="slide-badge">Offer</span>
+      <h2>Flexible Membership Plans</h2>
+      <p>Plans starting at just $20/month. No hidden fees. Cancel anytime.</p>
+    </div>
+
+    <button class="slide-arrow" id="slideNext">&#8250;</button>
+  </div>
+  <div class="slide-dots" id="slideDots"></div>
+</div>
+
+<footer>
+  <p>© Karamantas Gym — All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
